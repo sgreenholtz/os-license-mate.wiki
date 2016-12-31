@@ -8,3 +8,6 @@
 * OpenAPS
 * OpenHAB
 * OpenToonz
+
+[Apache Licensing Info](http://www.apache.org/licenses/)
+
